@@ -4,6 +4,20 @@ A complete local Python application for comparing two CSV datasets, validating t
 
 Example: compare orders against payments to identify missing payments, unexpected references, duplicate IDs, invalid records, and amount mismatches.
 
+### Tech Stack
+
+| Component | Tech |
+| --- | --- |
+| Local Run | [![Local Setup](https://img.shields.io/badge/Local_Setup-555555?style=for-the-badge)](#quick-start-ubuntu--pycharm) |
+| Frontend | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=323330) |
+| Backend | ![Python 3.11+](https://img.shields.io/badge/Python_3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) |
+| ASGI Server | ![Uvicorn](https://img.shields.io/badge/Uvicorn-364F6B?style=for-the-badge) |
+| Database | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) |
+| Testing | ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) |
+| CI | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
+| Container | [![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](#docker-alternative) |
+| Repo Size | ![Repo Size](https://img.shields.io/github/repo-size/Lylio/data-quality-workbench?style=for-the-badge) |
+
 ## Quick start (Ubuntu / PyCharm)
 
 Requires **Python 3.11 or newer**. No Node.js, database server, API keys, or paid services are needed.
