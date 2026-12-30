@@ -1,4 +1,4 @@
-# Reconcile — Data Quality & Reconciliation Workbench
+# Reconcile — Data Quality & Reconciliation Workbench 🧩
 
 A complete local Python application for comparing two CSV datasets, validating their records, investigating differences, and saving the resulting evidence.
 
